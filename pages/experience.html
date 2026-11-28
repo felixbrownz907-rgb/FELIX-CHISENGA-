@@ -1,0 +1,918 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Professional experience and career journey of Felix Chisenga, including university marketing and marketing coordination.">
+
+    <meta name="author" content="Felix Chisenga">
+
+    <title>Professional Experience | Felix Chisenga</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        .experience-page {
+            overflow: hidden;
+        }
+
+        .experience-hero {
+            padding: 85px 0;
+            color: white;
+            background:
+                linear-gradient(110deg, rgba(8, 25, 52, .96),
+                rgba(18, 75, 125, .88));
+        }
+
+        .experience-hero .section-label {
+            color: #a9d5ff;
+        }
+
+        .experience-hero h1 {
+            font-size: clamp(2.2rem, 5vw, 3.8rem);
+            max-width: 800px;
+            margin: 15px 0;
+        }
+
+        .experience-hero p {
+            max-width: 720px;
+            line-height: 1.8;
+            color: #e0eaf5;
+        }
+
+        .career-overview {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 20px;
+            margin-top: 35px;
+        }
+
+        .overview-card {
+            padding: 22px;
+            background: rgba(255,255,255,.09);
+            border: 1px solid rgba(255,255,255,.17);
+            border-radius: 14px;
+        }
+
+        .overview-card strong {
+            display: block;
+            font-size: 1.5rem;
+            margin-bottom: 7px;
+        }
+
+        .overview-card span {
+            color: #dce8f5;
+            font-size: .9rem;
+        }
+
+        .career-intro {
+            max-width: 850px;
+            line-height: 1.85;
+        }
+
+        .career-timeline {
+            position: relative;
+            max-width: 1000px;
+            margin: 45px auto;
+        }
+
+        .career-entry {
+            display: grid;
+            grid-template-columns: 190px 1fr;
+            gap: 28px;
+            margin-bottom: 35px;
+            align-items: start;
+        }
+
+        .career-date {
+            padding: 18px;
+            background: #edf4fc;
+            border-radius: 12px;
+            color: #174d80;
+            font-weight: 700;
+        }
+
+        .career-date span {
+            display: block;
+            font-size: .85rem;
+            font-weight: 400;
+            margin-top: 7px;
+        }
+
+        .career-content {
+            padding: 28px;
+            border: 1px solid #e1e7ef;
+            border-radius: 15px;
+            background: white;
+            box-shadow: 0 8px 25px rgba(20, 45, 75, .05);
+        }
+
+        .career-content h2 {
+            margin: 10px 0;
+        }
+
+        .career-content h3 {
+            color: #24669f;
+            margin-bottom: 15px;
+        }
+
+        .career-content p {
+            line-height: 1.8;
+        }
+
+        .career-status {
+            display: inline-block;
+            padding: 7px 12px;
+            border-radius: 30px;
+            background: #e5f5ec;
+            color: #176c3a;
+            font-size: .78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .role-list {
+            padding-left: 22px;
+            line-height: 1.9;
+            margin: 18px 0;
+        }
+
+        .role-list li {
+            margin-bottom: 7px;
+        }
+
+        .contribution-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .contribution-card {
+            padding: 25px;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            background: white;
+        }
+
+        .contribution-icon {
+            width: 46px;
+            height: 46px;
+            display: grid;
+            place-items: center;
+            border-radius: 12px;
+            background: #eaf3ff;
+            color: #175a96;
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+
+        .contribution-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .contribution-card p {
+            line-height: 1.7;
+            font-size: .95rem;
+        }
+
+        .work-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 22px;
+            margin-top: 30px;
+        }
+
+        .work-image {
+            margin: 0;
+            overflow: hidden;
+            border-radius: 15px;
+            background: #f0f3f7;
+            border: 1px solid #e1e7ef;
+        }
+
+        .work-image img {
+            display: block;
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+
+        .work-image figcaption {
+            padding: 15px;
+            font-size: .9rem;
+            font-weight: 600;
+        }
+
+        .career-values {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .career-value {
+            padding: 23px;
+            border-radius: 13px;
+            background: rgba(255,255,255,.08);
+            border: 1px solid rgba(255,255,255,.15);
+        }
+
+        .career-value h3 {
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .career-value p {
+            color: #dce8f5;
+            line-height: 1.7;
+        }
+
+        .experience-cta {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto;
+        }
+
+        .experience-cta p {
+            line-height: 1.8;
+            margin: 18px 0 25px;
+        }
+
+        @media (max-width: 650px) {
+            .experience-hero {
+                padding: 55px 0;
+            }
+
+            .career-entry {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            .career-content {
+                padding: 20px;
+            }
+
+            .work-image img {
+                height: 220px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="site-header">
+
+        <div class="container header-container">
+
+            <a href="../index.html" class="brand">
+                <span class="brand-name">Felix Chisenga</span>
+                <span class="brand-subtitle">Professional Portfolio</span>
+            </a>
+
+            <nav class="main-navigation">
+
+                <a href="../index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="experience.html">Experience</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="certifications.html">Certifications</a>
+                <a href="contact.html">Contact</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main class="experience-page">
+
+        <!-- ================= HERO ================= -->
+
+        <section class="experience-hero">
+
+            <div class="container">
+
+                <span class="section-label">
+                    PROFESSIONAL JOURNEY
+                </span>
+
+                <h1>
+                    Experience, Leadership &amp; Professional Growth
+                </h1>
+
+                <p>
+                    My professional journey reflects experience in
+                    university marketing, institutional promotion,
+                    communication and professional development.
+                    I continue to build my capabilities across
+                    business, technology and health-related disciplines.
+                </p>
+
+                <div class="career-overview">
+
+                    <div class="overview-card">
+                        <strong>5+ Years</strong>
+                        <span>Marketing experience</span>
+                    </div>
+
+                    <div class="overview-card">
+                        <strong>2</strong>
+                        <span>University institutions</span>
+                    </div>
+
+                    <div class="overview-card">
+                        <strong>2021–Present</strong>
+                        <span>Professional journey</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CAREER INTRODUCTION ================= -->
+
+        <section class="section">
+
+            <div class="container">
+
+                <span class="section-label">
+                    CAREER OVERVIEW
+                </span>
+
+                <h2>
+                    My Professional Background
+                </h2>
+
+                <p class="section-intro career-intro">
+                    My professional experience has developed through
+                    working in the higher education environment,
+                    particularly in marketing and institutional
+                    promotion. Working within universities has given
+                    me exposure to communicating educational
+                    opportunities, supporting institutional visibility
+                    and engaging with prospective students.
+                </p>
+
+                <p class="career-intro">
+                    Alongside my professional responsibilities,
+                    I continue to pursue academic development in
+                    business administration and occupational health
+                    and safety, building on my completed diploma
+                    in clinical medicine.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= EMPLOYMENT HISTORY ================= -->
+
+        <section class="section section-light">
+
+            <div class="container">
+
+                <span class="section-label">
+                    EMPLOYMENT HISTORY
+                </span>
+
+                <h2>
+                    Career Timeline
+                </h2>
+
+                <p class="section-intro">
+                    My employment history and progression within
+                    the university education sector.
+                </p>
+
+
+                <div class="career-timeline">
+
+
+                    <!-- SUNNINGDALE UNIVERSITY -->
+
+                    <article class="career-entry">
+
+                        <div class="career-date">
+
+                            January 2026 – Present
+
+                            <span>Current Employment</span>
+
+                        </div>
+
+                        <div class="career-content">
+
+                            <span class="career-status">
+                                Current Position
+                            </span>
+
+                            <h2>
+                                Marketing Coordinator
+                            </h2>
+
+                            <h3>
+                                Sunningdale University
+                            </h3>
+
+                            <p>
+                                Currently serving as Marketing
+                                Coordinator, contributing to the
+                                coordination and development of
+                                university marketing activities
+                                and institutional communication.
+                            </p>
+
+                            <h3>Role and Areas of Contribution</h3>
+
+                            <ul class="role-list">
+
+                                <li>
+                                    Coordinating marketing activities
+                                    and promotional initiatives.
+                                </li>
+
+                                <li>
+                                    Supporting institutional visibility
+                                    and brand communication.
+                                </li>
+
+                                <li>
+                                    Promoting academic programmes
+                                    and educational opportunities.
+                                </li>
+
+                                <li>
+                                    Engaging prospective students
+                                    and supporting student recruitment
+                                    activities.
+                                </li>
+
+                                <li>
+                                    Participating in institutional
+                                    outreach and partnership
+                                    communication.
+                                </li>
+
+                                <li>
+                                    Supporting marketing planning
+                                    and coordination.
+                                </li>
+
+                            </ul>
+
+                            <p>
+                                This role continues to strengthen
+                                my experience in marketing
+                                coordination, institutional
+                                communication and the higher
+                                education sector.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- ROCKVIEW UNIVERSITY -->
+
+                    <article class="career-entry">
+
+                        <div class="career-date">
+
+                            2021 – January 2026
+
+                            <span>Previous Employment</span>
+
+                        </div>
+
+                        <div class="career-content">
+
+                            <span class="career-status">
+                                Previous Experience
+                            </span>
+
+                            <h2>
+                                Marketing Officer
+                            </h2>
+
+                            <h3>
+                                Rockview University
+                            </h3>
+
+                            <p>
+                                Previously worked in marketing
+                                at Rockview University, gaining
+                                professional experience in
+                                university marketing and
+                                institutional promotional activities.
+                            </p>
+
+                            <h3>Role and Areas of Contribution</h3>
+
+                            <ul class="role-list">
+
+                                <li>
+                                    Supporting university marketing
+                                    and promotional activities.
+                                </li>
+
+                                <li>
+                                    Communicating academic
+                                    opportunities to prospective
+                                    students.
+                                </li>
+
+                                <li>
+                                    Supporting institutional
+                                    visibility and marketing
+                                    communication.
+                                </li>
+
+                                <li>
+                                    Participating in student
+                                    engagement and recruitment
+                                    activities.
+                                </li>
+
+                                <li>
+                                    Contributing to the promotion
+                                    of the university and its
+                                    academic programmes.
+                                </li>
+
+                            </ul>
+
+                            <p>
+                                This experience contributed to
+                                the development of my professional
+                                foundation in marketing and
+                                higher education communication.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROFESSIONAL COMPETENCIES ================= -->
+
+        <section class="section">
+
+            <div class="container">
+
+                <span class="section-label">
+                    PROFESSIONAL CAPABILITIES
+                </span>
+
+                <h2>
+                    Areas of Professional Contribution
+                </h2>
+
+                <p class="section-intro">
+                    The following areas represent the marketing
+                    and professional activities associated with
+                    my university experience.
+                </p>
+
+                <div class="contribution-grid">
+
+                    <article class="contribution-card">
+
+                        <div class="contribution-icon">◎</div>
+
+                        <h3>Marketing Coordination</h3>
+
+                        <p>
+                            Coordinating marketing activities
+                            and supporting the organisation
+                            of institutional promotional work.
+                        </p>
+
+                    </article>
+
+
+                    <article class="contribution-card">
+
+                        <div class="contribution-icon">✦</div>
+
+                        <h3>Brand Communication</h3>
+
+                        <p>
+                            Supporting consistent institutional
+                            messaging and communicating
+                            educational opportunities.
+                        </p>
+
+                    </article>
+
+
+                    <article class="contribution-card">
+
+                        <div class="contribution-icon">↗</div>
+
+                        <h3>Student Engagement</h3>
+
+                        <p>
+                            Supporting communication with
+                            prospective students and promoting
+                            academic programmes.
+                        </p>
+
+                    </article>
+
+
+                    <article class="contribution-card">
+
+                        <div class="contribution-icon">◇</div>
+
+                        <h3>Digital Marketing</h3>
+
+                        <p>
+                            Applying physical and online
+                            marketing approaches to institutional
+                            promotional activities.
+                        </p>
+
+                    </article>
+
+
+                    <article class="contribution-card">
+
+                        <div class="contribution-icon">⌘</div>
+
+                        <h3>Professional Communication</h3>
+
+                        <p>
+                            Developing communication and
+                            engagement within the university
+                            and education environment.
+                        </p>
+
+                    </article>
+
+
+                    <article class="contribution-card">
+
+                        <div class="contribution-icon">＋</div>
+
+                        <h3>Professional Development</h3>
+
+                        <p>
+                            Combining practical work experience
+                            with continuous academic and
+                            professional learning.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= VISUAL EVIDENCE ================= -->
+
+        <section class="section section-light">
+
+            <div class="container">
+
+                <span class="section-label">
+                    PROFESSIONAL EVIDENCE
+                </span>
+
+                <h2>
+                    Work &amp; Professional Journey
+                </h2>
+
+                <p class="section-intro">
+                    Selected visual records from my existing
+                    professional portfolio.
+                </p>
+
+                <div class="work-gallery">
+
+                    <figure class="work-image">
+
+                        <img
+                            src="https://pub-b3e2d39712e84119875e84c5ec5f5c09.r2.dev/My%20documents/IMG-20260522-WA0034.jpg"
+                            alt="Felix Chisenga professional portfolio photograph"
+                            loading="lazy"
+                        >
+
+                        <figcaption>
+                            Professional Portfolio Evidence
+                        </figcaption>
+
+                    </figure>
+
+
+                    <figure class="work-image">
+
+                        <img
+                            src="https://pub-b3e2d39712e84119875e84c5ec5f5c09.r2.dev/My%20documents/Screenshot_20260824-143920.jpg"
+                            alt="Selected professional development record"
+                            loading="lazy"
+                        >
+
+                        <figcaption>
+                            Professional Development Record
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+                <p>
+                    Additional photographs, institutional
+                    activities and documented achievements
+                    can be added to this section as they
+                    become available.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROFESSIONAL PHILOSOPHY ================= -->
+
+        <section class="section section-dark">
+
+            <div class="container">
+
+                <span class="section-label">
+                    PROFESSIONAL VALUES
+                </span>
+
+                <h2>
+                    My Approach to Professional Growth
+                </h2>
+
+                <p class="section-intro">
+                    I believe professional development requires
+                    a combination of knowledge, experience,
+                    responsibility and continuous improvement.
+                </p>
+
+                <div class="career-values">
+
+                    <article class="career-value">
+
+                        <h3>Continuous Learning</h3>
+
+                        <p>
+                            Developing knowledge through
+                            academic studies, practical
+                            experience and professional training.
+                        </p>
+
+                    </article>
+
+
+                    <article class="career-value">
+
+                        <h3>Innovation</h3>
+
+                        <p>
+                            Exploring new ideas, technology
+                            and improved approaches to
+                            professional work.
+                        </p>
+
+                    </article>
+
+
+                    <article class="career-value">
+
+                        <h3>Professional Excellence</h3>
+
+                        <p>
+                            Maintaining commitment to
+                            professional responsibility,
+                            quality and development.
+                        </p>
+
+                    </article>
+
+
+                    <article class="career-value">
+
+                        <h3>Practical Impact</h3>
+
+                        <p>
+                            Applying knowledge and skills
+                            to real professional and
+                            organisational environments.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CAREER CONTACT ================= -->
+
+        <section class="section">
+
+            <div class="container experience-cta">
+
+                <span class="section-label">
+                    PROFESSIONAL CONNECTIONS
+                </span>
+
+                <h2>
+                    Let's Work Together
+                </h2>
+
+                <p>
+                    I welcome professional opportunities,
+                    business collaborations, institutional
+                    partnerships and projects that encourage
+                    innovation, learning and professional growth.
+                </p>
+
+                <div class="hero-actions"
+                     style="justify-content:center;">
+
+                    <a href="contact.html" class="btn btn-primary">
+                        Contact Me
+                    </a>
+
+                    <a href="projects.html" class="btn btn-secondary">
+                        Explore My Projects
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-container">
+
+            <div>
+
+                <p>
+                    © <span data-current-year>2026</span>
+                    Felix Chisenga. All rights reserved.
+                </p>
+
+                <p>Professional Portfolio</p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="../index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="../js/main.js"></script>
+
+</body>
+</html>
