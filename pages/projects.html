@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Felix Chisenga</title>
+  <meta name="description" content="Professional projects in business, marketing, technology and digital innovation by Felix Chisenga.">
+
+  <link rel="stylesheet" href="../css/style.css">
+
+  <style>
+    .projects-hero {
+      padding: 75px 8%;
+      background: linear-gradient(135deg, #071b35, #123d68);
+      color: white;
+      border-radius: 0 0 28px 28px;
+    }
+
+    .projects-hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      margin-bottom: 15px;
+    }
+
+    .projects-hero p {
+      max-width: 750px;
+      line-height: 1.8;
+      color: #dce8f5;
+    }
+
+    .projects-container {
+      max-width: 1150px;
+      margin: 55px auto;
+      padding: 0 22px;
+    }
+
+    .section-intro {
+      margin-bottom: 30px;
+    }
+
+    .section-intro p {
+      color: #687586;
+      line-height: 1.7;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 25px;
+    }
+
+    .project-card {
+      background: white;
+      border: 1px solid #e4eaf0;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(15, 35, 60, .07);
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 15px 35px rgba(15, 35, 60, .12);
+    }
+
+    .project-visual {
+      min-height: 175px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 3.2rem;
+      background: linear-gradient(135deg, #123d68, #2877ad);
+    }
+
+    .project-card:nth-child(2) .project-visual {
+      background: linear-gradient(135deg, #172554, #2563a5);
+    }
+
+    .project-card:nth-child(3) .project-visual {
+      background: linear-gradient(135deg, #075985, #0e7490);
+    }
+
+    .project-card:nth-child(4) .project-visual {
+      background: linear-gradient(135deg, #26364c, #64748b);
+    }
+
+    .project-content {
+      padding: 25px;
+    }
+
+    .project-content h3 {
+      color: #102b49;
+      margin-bottom: 12px;
+      font-size: 1.25rem;
+    }
+
+    .project-content p {
+      color: #596779;
+      line-height: 1.75;
+      font-size: .96rem;
+    }
+
+    .project-status {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 7px 12px;
+      border-radius: 30px;
+      background: #edf4fb;
+      color: #174a78;
+      font-size: .78rem;
+      font-weight: 700;
+    }
+
+    .project-type {
+      color: #2672a8;
+      font-size: .78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .approach {
+      margin: 65px 0;
+      padding: 40px;
+      border-radius: 20px;
+      background: #f2f6fa;
+    }
+
+    .approach h2 {
+      color: #102b49;
+      margin-bottom: 15px;
+    }
+
+    .approach p {
+      color: #596779;
+      line-height: 1.8;
+    }
+
+    .contact-banner {
+      padding: 45px 25px;
+      text-align: center;
+      color: white;
+      background: #102b49;
+      border-radius: 20px;
+      margin-bottom: 55px;
+    }
+
+    .contact-banner p {
+      color: #dce8f5;
+      margin: 12px auto 22px;
+      max-width: 650px;
+      line-height: 1.7;
+    }
+
+    .contact-banner a {
+      display: inline-block;
+      padding: 12px 24px;
+      background: white;
+      color: #102b49;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 700;
+    }
+
+    @media (max-width: 600px) {
+      .projects-hero {
+        padding: 55px 22px;
+      }
+
+      .approach {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="education.html">Education</a>
+      <a href="experience.html">Experience</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="certifications.html">Certifications</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="projects-hero">
+      <p class="project-type" style="color:#a9d7ff;">Professional Portfolio</p>
+      <h1>Projects & Innovation</h1>
+      <p>
+        Exploring ideas, developing digital solutions and applying
+        business, marketing, technology and healthcare knowledge
+        to practical opportunities.
+      </p>
+    </section>
+
+    <section class="projects-container">
+
+      <div class="section-intro">
+        <h2>Selected Projects</h2>
+        <p>
+          A collection of initiatives and development work reflecting
+          my professional interests, entrepreneurial thinking and
+          commitment to practical innovation.
+        </p>
+      </div>
+
+      <div class="project-grid">
+
+        <article class="project-card">
+          <div class="project-visual">📺</div>
+          <div class="project-content">
+            <span class="project-type">Media & Technology</span>
+            <h3>ITIA-smart TV</h3>
+            <p>
+              An internet television network concept designed around
+              continuous programming in education, business,
+              technology and innovation. The proposed platform
+              combines scheduled broadcasting with the ability to
+              interrupt the schedule for live broadcasts.
+            </p>
+            <span class="project-status">Concept & Development</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-visual">💻</div>
+          <div class="project-content">
+            <span class="project-type">Technology Education</span>
+            <h3>IT International Academy</h3>
+            <p>
+              A technology education initiative focused on practical
+              training in networking, cybersecurity, software
+              development and emerging technologies. Its learning
+              philosophy emphasises hands-on practice alongside
+              classroom instruction.
+            </p>
+            <span class="project-status">Ongoing Initiative</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-visual">🎓</div>
+          <div class="project-content">
+            <span class="project-type">Digital Education</span>
+            <h3>University E-campus</h3>
+            <p>
+              Digital education platform development involving
+              student access, academic administration, course
+              management and online learning workflows.
+              The initiative explores how technology can support
+              more accessible university education.
+            </p>
+            <span class="project-status">Development Work</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-visual">📈</div>
+          <div class="project-content">
+            <span class="project-type">Business & Marketing</span>
+            <h3>University Marketing & Outreach</h3>
+            <p>
+              Professional work in university marketing, institutional
+              communication, student recruitment and partnership
+              outreach. This work brings together marketing strategy,
+              communication and relationship development.
+            </p>
+            <span class="project-status">Professional Experience</span>
+          </div>
+        </article>
+
+      </div>
+
+      <section class="approach">
+        <h2>My Approach to Projects</h2>
+        <p>
+          I believe that a good project should solve a real problem.
+          My approach combines identifying opportunities, understanding
+          the people who will use a solution, planning its implementation,
+          applying appropriate technology and evaluating its value.
+        </p>
+        <p>
+          My interests span business development, digital transformation,
+          technology education, healthcare and occupational safety.
+          I aim to connect these disciplines to create practical and
+          sustainable solutions.
+        </p>
+      </section>
+
+      <section class="contact-banner">
+        <h2>Have a Project or Partnership Idea?</h2>
+        <p>
+          I welcome professional conversations, collaborations,
+          innovation opportunities and partnerships.
+        </p>
+        <a href="contact.html">Contact Me</a>
+      </section>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Felix Chisenga. All rights reserved.</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+
+</body>
+</html>
