@@ -1,0 +1,1331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Professional skills and competencies of Felix Chisenga across business, marketing, technology, healthcare and occupational health and safety.">
+
+    <meta name="author" content="Felix Chisenga">
+
+    <title>Skills &amp; Competencies | Felix Chisenga</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+
+        .skills-hero {
+            padding: 85px 0;
+            color: white;
+            background: linear-gradient(120deg, #071b35, #145b91);
+        }
+
+        .skills-hero .section-label {
+            color: #b5dcff;
+        }
+
+        .skills-hero h1 {
+            font-size: clamp(2.2rem, 5vw, 3.7rem);
+            max-width: 850px;
+            margin: 15px 0;
+        }
+
+        .skills-hero p {
+            max-width: 750px;
+            line-height: 1.9;
+            color: #e1edf8;
+        }
+
+        .skills-overview {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 18px;
+            margin-top: 35px;
+        }
+
+        .skills-overview-card {
+            padding: 22px;
+            border-radius: 14px;
+            background: rgba(255,255,255,.1);
+            border: 1px solid rgba(255,255,255,.18);
+        }
+
+        .skills-overview-card strong {
+            display: block;
+            font-size: 1.4rem;
+            margin-bottom: 8px;
+        }
+
+        .skills-overview-card span {
+            font-size: .9rem;
+            color: #e1edf8;
+        }
+
+        .skills-category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 23px;
+            margin-top: 35px;
+        }
+
+        .professional-skill-card {
+            padding: 27px;
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            box-shadow: 0 8px 25px rgba(15,40,70,.05);
+            transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .professional-skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 14px 32px rgba(15,40,70,.1);
+        }
+
+        .skill-icon {
+            width: 55px;
+            height: 55px;
+            display: grid;
+            place-items: center;
+            border-radius: 14px;
+            background: #eaf3ff;
+            font-size: 1.7rem;
+            margin-bottom: 18px;
+        }
+
+        .professional-skill-card h3 {
+            margin-bottom: 12px;
+        }
+
+        .professional-skill-card p {
+            line-height: 1.75;
+            font-size: .95rem;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 18px;
+        }
+
+        .skill-tags span {
+            padding: 7px 11px;
+            border-radius: 20px;
+            background: #edf3f9;
+            color: #254d72;
+            font-size: .78rem;
+        }
+
+        .video-intro {
+            max-width: 800px;
+            line-height: 1.8;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .video-card {
+            overflow: hidden;
+            background: white;
+            border: 1px solid #e1e7ef;
+            border-radius: 16px;
+            box-shadow: 0 8px 25px rgba(15,40,70,.06);
+        }
+
+        .video-frame {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: #071b35;
+        }
+
+        .video-frame iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .video-card-content {
+            padding: 22px;
+        }
+
+        .video-card-content h3 {
+            margin-bottom: 10px;
+        }
+
+        .video-card-content p {
+            font-size: .92rem;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .video-link {
+            color: #1769aa;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .video-link:hover {
+            text-decoration: underline;
+        }
+
+        .resource-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .resource-card {
+            padding: 24px;
+            border-radius: 14px;
+            background: white;
+            border: 1px solid #e2e8f0;
+        }
+
+        .resource-card h3 {
+            margin-bottom: 12px;
+        }
+
+        .resource-card p {
+            line-height: 1.7;
+            font-size: .94rem;
+            margin-bottom: 15px;
+        }
+
+        .resource-card a {
+            color: #1769aa;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .resource-card a:hover {
+            text-decoration: underline;
+        }
+
+        .skills-philosophy {
+            padding: 35px;
+            border-radius: 17px;
+            background: linear-gradient(120deg, #102d50, #17669c);
+            color: white;
+            margin-top: 35px;
+        }
+
+        .skills-philosophy h3 {
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .skills-philosophy p {
+            color: #e2edf8;
+            line-height: 1.9;
+        }
+
+        @media(max-width: 600px) {
+            .skills-hero {
+                padding: 55px 0;
+            }
+
+            .professional-skill-card {
+                padding: 21px;
+            }
+
+            .skills-philosophy {
+                padding: 24px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="site-header">
+
+        <div class="container header-container">
+
+            <a href="../index.html" class="brand">
+                <span class="brand-name">Felix Chisenga</span>
+                <span class="brand-subtitle">Professional Portfolio</span>
+            </a>
+
+            <nav class="main-navigation">
+
+                <a href="../index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="experience.html">Experience</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="certifications.html">Certifications</a>
+                <a href="contact.html">Contact</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+
+        <section class="skills-hero">
+
+            <div class="container">
+
+                <span class="section-label">
+                    PROFESSIONAL CAPABILITIES
+                </span>
+
+                <h1>
+                    Skills, Knowledge &amp; Professional Competencies
+                </h1>
+
+                <p>
+                    A multidisciplinary collection of academic
+                    knowledge, professional competencies and
+                    areas of continuous development across
+                    business, marketing, technology, healthcare
+                    and occupational health and safety.
+                </p>
+
+                <div class="skills-overview">
+
+                    <div class="skills-overview-card">
+                        <strong>Business</strong>
+                        <span>Administration and management</span>
+                    </div>
+
+                    <div class="skills-overview-card">
+                        <strong>Marketing</strong>
+                        <span>Institutional and digital marketing</span>
+                    </div>
+
+                    <div class="skills-overview-card">
+                        <strong>Technology</strong>
+                        <span>IT and digital innovation</span>
+                    </div>
+
+                    <div class="skills-overview-card">
+                        <strong>Health</strong>
+                        <span>Clinical medicine and workplace safety</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SKILLS INTRODUCTION ================= -->
+
+        <section class="section">
+
+            <div class="container">
+
+                <span class="section-label">
+                    PROFESSIONAL PROFILE
+                </span>
+
+                <h2>
+                    My Skills Framework
+                </h2>
+
+                <p class="section-intro">
+                    My competencies are developed through formal
+                    education, professional employment,
+                    technical learning and independent study.
+                    The following sections organise my areas
+                    of knowledge and professional development.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= BUSINESS SKILLS ================= -->
+
+        <section class="section section-light">
+
+            <div class="container">
+
+                <span class="section-label">
+                    FIELD 01
+                </span>
+
+                <h2>
+                    Business Administration &amp; Management
+                </h2>
+
+                <p class="section-intro">
+                    Business knowledge focused on organisational
+                    performance, management, entrepreneurship
+                    and the development of sustainable business
+                    operations.
+                </p>
+
+                <div class="skills-category-grid">
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">📊</div>
+
+                        <h3>Business Management</h3>
+
+                        <p>
+                            Understanding organisational
+                            structures, management functions,
+                            planning, coordination and
+                            decision-making.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>Management</span>
+                            <span>Planning</span>
+                            <span>Organisation</span>
+                        </div>
+
+                    </article>
+
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">💼</div>
+
+                        <h3>Entrepreneurship</h3>
+
+                        <p>
+                            Exploring business opportunities,
+                            business models, enterprise
+                            development and value creation.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>Business Ideas</span>
+                            <span>Innovation</span>
+                            <span>Enterprise</span>
+                        </div>
+
+                    </article>
+
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">📈</div>
+
+                        <h3>Business Strategy</h3>
+
+                        <p>
+                            Developing an understanding of
+                            strategic planning, business
+                            objectives and organisational
+                            performance.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>Strategy</span>
+                            <span>Analysis</span>
+                            <span>Performance</span>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= MARKETING SKILLS ================= -->
+
+        <section class="section">
+
+            <div class="container">
+
+                <span class="section-label">
+                    FIELD 02
+                </span>
+
+                <h2>
+                    Marketing &amp; Digital Marketing
+                </h2>
+
+                <p class="section-intro">
+                    Professional experience and learning
+                    related to marketing coordination,
+                    institutional promotion, communication
+                    and digital marketing.
+                </p>
+
+                <div class="skills-category-grid">
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">🎯</div>
+
+                        <h3>Marketing Strategy</h3>
+
+                        <p>
+                            Understanding target audiences,
+                            marketing objectives, positioning
+                            and promotional planning.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>Strategy</span>
+                            <span>Positioning</span>
+                            <span>Campaigns</span>
+                        </div>
+
+                    </article>
+
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">📱</div>
+
+                        <h3>Digital Marketing</h3>
+
+                        <p>
+                            Online promotion, digital
+                            communication, social media
+                            marketing and online engagement.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>Social Media</span>
+                            <span>Online Promotion</span>
+                            <span>Digital Content</span>
+                        </div>
+
+                    </article>
+
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">🏫</div>
+
+                        <h3>Institutional Marketing</h3>
+
+                        <p>
+                            Promoting educational institutions,
+                            communicating academic opportunities
+                            and supporting student engagement.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>Education</span>
+                            <span>Communication</span>
+                            <span>Recruitment</span>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TECHNOLOGY SKILLS ================= -->
+
+        <section class="section section-light">
+
+            <div class="container">
+
+                <span class="section-label">
+                    FIELD 03
+                </span>
+
+                <h2>
+                    Information Technology &amp; Digital Innovation
+                </h2>
+
+                <p class="section-intro">
+                    Technical learning and professional interests
+                    in modern computing, digital systems,
+                    software development and emerging technologies.
+                </p>
+
+                <div class="skills-category-grid">
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">💻</div>
+
+                        <h3>Information Technology</h3>
+
+                        <p>
+                            Computer systems, information
+                            technology concepts, digital
+                            infrastructure and IT operations.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>IT</span>
+                            <span>Systems</span>
+                            <span>Digital Infrastructure</span>
+                        </div>
+
+                    </article>
+
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">🌐</div>
+
+                        <h3>Computer Networking</h3>
+
+                        <p>
+                            Networking concepts, network
+                            infrastructure, connectivity
+                            and network administration
+                            learning.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>Networking</span>
+                            <span>CCNA Learning</span>
+                            <span>Infrastructure</span>
+                        </div>
+
+                    </article>
+
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">🧠</div>
+
+                        <h3>Artificial Intelligence</h3>
+
+                        <p>
+                            Exploring artificial intelligence,
+                            intelligent systems, AI-assisted
+                            workflows and practical applications
+                            in business and technology.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>AI</span>
+                            <span>Automation</span>
+                            <span>Innovation</span>
+                        </div>
+
+                    </article>
+
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">🔐</div>
+
+                        <h3>Cybersecurity</h3>
+
+                        <p>
+                            Learning about information
+                            security, cyber threats,
+                            network protection and
+                            digital safety.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>Cybersecurity</span>
+                            <span>Cyber Operations</span>
+                            <span>Security</span>
+                        </div>
+
+                    </article>
+
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">⚙️</div>
+
+                        <h3>Software &amp; Digital Systems</h3>
+
+                        <p>
+                            Exploring software development,
+                            digital platforms, databases
+                            and modern web technologies.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>Software</span>
+                            <span>Web Systems</span>
+                            <span>Databases</span>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CLINICAL MEDICINE ================= -->
+
+        <section class="section">
+
+            <div class="container">
+
+                <span class="section-label">
+                    FIELD 04
+                </span>
+
+                <h2>
+                    Clinical Medicine &amp; Healthcare
+                </h2>
+
+                <p class="section-intro">
+                    An academic foundation in clinical medicine,
+                    with continuing interest in healthcare
+                    knowledge and professional development.
+                </p>
+
+                <div class="skills-category-grid">
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">🩺</div>
+
+                        <h3>Clinical Medicine</h3>
+
+                        <p>
+                            Academic foundation in clinical
+                            medicine and healthcare-related
+                            knowledge.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>Clinical Medicine</span>
+                            <span>Healthcare</span>
+                        </div>
+
+                    </article>
+
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">🏥</div>
+
+                        <h3>Healthcare Systems</h3>
+
+                        <p>
+                            Understanding healthcare
+                            environments, health services
+                            and professional healthcare
+                            responsibilities.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>Health Services</span>
+                            <span>Health Systems</span>
+                        </div>
+
+                    </article>
+
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">📚</div>
+
+                        <h3>Healthcare Learning</h3>
+
+                        <p>
+                            Continued development of
+                            healthcare knowledge through
+                            academic learning and
+                            professional education.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>Learning</span>
+                            <span>Health Education</span>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= OCCUPATIONAL HEALTH ================= -->
+
+        <section class="section section-light">
+
+            <div class="container">
+
+                <span class="section-label">
+                    FIELD 05
+                </span>
+
+                <h2>
+                    Occupational Health &amp; Safety
+                </h2>
+
+                <p class="section-intro">
+                    Academic and practical development in
+                    workplace health, hazard identification,
+                    risk assessment, accident prevention
+                    and safety management.
+                </p>
+
+                <div class="skills-category-grid">
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">🦺</div>
+
+                        <h3>Workplace Safety</h3>
+
+                        <p>
+                            Understanding workplace safety
+                            principles, safe working practices
+                            and occupational risk prevention.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>Safety</span>
+                            <span>Prevention</span>
+                        </div>
+
+                    </article>
+
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">⚠️</div>
+
+                        <h3>Risk Assessment</h3>
+
+                        <p>
+                            Learning to identify workplace
+                            hazards, evaluate risks and
+                            understand suitable control measures.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>Hazards</span>
+                            <span>Risk Assessment</span>
+                        </div>
+
+                    </article>
+
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">🔥</div>
+
+                        <h3>Accident Prevention</h3>
+
+                        <p>
+                            Understanding accident prevention,
+                            workplace incident management
+                            and safety improvement.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>Accident Prevention</span>
+                            <span>Safety Management</span>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROFESSIONAL COMPETENCIES ================= -->
+
+        <section class="section">
+
+            <div class="container">
+
+                <span class="section-label">
+                    CROSS-DISCIPLINARY SKILLS
+                </span>
+
+                <h2>
+                    Professional Competencies
+                </h2>
+
+                <div class="skills-category-grid">
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">🤝</div>
+
+                        <h3>Communication</h3>
+
+                        <p>
+                            Professional communication,
+                            information sharing and
+                            stakeholder engagement.
+                        </p>
+
+                    </article>
+
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">👥</div>
+
+                        <h3>Teamwork</h3>
+
+                        <p>
+                            Working with others toward
+                            shared organisational and
+                            professional objectives.
+                        </p>
+
+                    </article>
+
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">🧭</div>
+
+                        <h3>Leadership &amp; Coordination</h3>
+
+                        <p>
+                            Professional coordination,
+                            responsibility, organisation
+                            and continuous improvement.
+                        </p>
+
+                    </article>
+
+
+                    <article class="professional-skill-card">
+
+                        <div class="skill-icon">🔎</div>
+
+                        <h3>Analytical Thinking</h3>
+
+                        <p>
+                            Examining information,
+                            understanding problems
+                            and exploring practical
+                            solutions.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROFESSIONAL VIDEO LIBRARY ================= -->
+
+        <section class="section section-dark">
+
+            <div class="container">
+
+                <span class="section-label">
+                    PROFESSIONAL VIDEO LIBRARY
+                </span>
+
+                <h2>
+                    Learn From Professional Educational Videos
+                </h2>
+
+                <p class="section-intro video-intro">
+                    Explore educational introductions and
+                    professional learning resources from
+                    established education and healthcare
+                    organisations. These videos complement
+                    the fields represented in my portfolio.
+                </p>
+
+
+                <div class="video-grid">
+
+                    <!-- HEALTHCARE VIDEO -->
+
+                    <article class="video-card">
+
+                        <div class="video-frame">
+
+                            <iframe
+                                src="https://www.youtube-nocookie.com/embed/fvkCs_63HSM"
+                                title="Introduction to Healthcare Careers"
+                                loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
+
+                        </div>
+
+                        <div class="video-card-content">
+
+                            <h3>
+                                Introduction to Healthcare Careers
+                            </h3>
+
+                            <p>
+                                An introductory healthcare career
+                                video covering professional roles
+                                and healthcare career pathways.
+                            </p>
+
+                            <a class="video-link"
+                               href="https://www.youtube.com/watch?v=fvkCs_63HSM"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Open on YouTube →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- BUSINESS AND MARKETING -->
+
+                    <article class="video-card">
+
+                        <div class="video-card-content">
+
+                            <div class="skill-icon">📊</div>
+
+                            <h3>
+                                Business &amp; Entrepreneurship
+                            </h3>
+
+                            <p>
+                                Explore professional sessions
+                                covering business management,
+                                entrepreneurship, financial
+                                management and business operations.
+                            </p>
+
+                            <a class="video-link"
+                               href="https://transformationcollege.org/our-sessions/"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Explore Business Videos →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- DIGITAL MARKETING -->
+
+                    <article class="video-card">
+
+                        <div class="video-card-content">
+
+                            <div class="skill-icon">📱</div>
+
+                            <h3>
+                                Digital Marketing Education
+                            </h3>
+
+                            <p>
+                                Explore professional learning
+                                sessions covering Google Ads,
+                                digital advertising, analytics,
+                                marketing intelligence and
+                                campaign management.
+                            </p>
+
+                            <a class="video-link"
+                               href="https://transformationcollege.org/our-sessions/"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Explore Marketing Videos →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- TECHNOLOGY -->
+
+                    <article class="video-card">
+
+                        <div class="video-card-content">
+
+                            <div class="skill-icon">💻</div>
+
+                            <h3>
+                                Information Technology Careers
+                            </h3>
+
+                            <p>
+                                Explore career-profile videos
+                                introducing information
+                                technology professionals
+                                and their work.
+                            </p>
+
+                            <a class="video-link"
+                               href="https://digitalpromise.org/resources/global-competence-and-career-and-technical-education-introduction/video-library/"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Explore Technology Videos →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- AI AND BUSINESS -->
+
+                    <article class="video-card">
+
+                        <div class="video-card-content">
+
+                            <div class="skill-icon">🤖</div>
+
+                            <h3>
+                                Artificial Intelligence in Business
+                            </h3>
+
+                            <p>
+                                Explore professional sessions
+                                covering AI applications in
+                                marketing, business operations,
+                                customer service and information
+                                technology.
+                            </p>
+
+                            <a class="video-link"
+                               href="https://transformationcollege.org/our-sessions/"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Explore AI Learning Videos →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- OCCUPATIONAL HEALTH AND SAFETY -->
+
+                    <article class="video-card">
+
+                        <div class="video-card-content">
+
+                            <div class="skill-icon">🦺</div>
+
+                            <h3>
+                                Occupational Health &amp; Safety
+                            </h3>
+
+                            <p>
+                                Explore professional learning
+                                sessions introducing occupational
+                                health and safety management
+                                and risk management principles.
+                            </p>
+
+                            <a class="video-link"
+                               href="https://transformationcollege.org/our-sessions/"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Explore Safety Videos →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PUBLIC HEALTH -->
+
+                    <article class="video-card">
+
+                        <div class="video-card-content">
+
+                            <div class="skill-icon">🏥</div>
+
+                            <h3>
+                                Public Health &amp; Digital Health
+                            </h3>
+
+                            <p>
+                                Explore professional health
+                                education videos covering
+                                artificial intelligence,
+                                telehealth and health
+                                information management.
+                            </p>
+
+                            <a class="video-link"
+                               href="https://www.paho.org/en/digital-literacy-program"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Explore Health Videos →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROFESSIONAL DEVELOPMENT ================= -->
+
+        <section class="section">
+
+            <div class="container">
+
+                <span class="section-label">
+                    CONTINUOUS DEVELOPMENT
+                </span>
+
+                <h2>
+                    Building Skills Through Continuous Learning
+                </h2>
+
+                <p class="section-intro">
+                    Professional capabilities develop through
+                    education, practical application, experience
+                    and ongoing learning. My objective is to
+                    continue strengthening knowledge across
+                    my academic and professional disciplines.
+                </p>
+
+                <div class="skills-philosophy">
+
+                    <h3>
+                        Knowledge. Practice. Innovation.
+                    </h3>
+
+                    <p>
+                        I believe that professional development
+                        should go beyond acquiring information.
+                        Knowledge becomes more valuable when
+                        it is applied to practical situations,
+                        used to solve problems and developed
+                        into meaningful solutions.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTACT ================= -->
+
+        <section class="section section-light">
+
+            <div class="container">
+
+                <div style="text-align:center;">
+
+                    <span class="section-label">
+                        PROFESSIONAL CONNECTIONS
+                    </span>
+
+                    <h2>
+                        Let's Connect
+                    </h2>
+
+                    <p class="section-intro">
+                        For professional opportunities,
+                        collaborations, projects and
+                        knowledge-sharing engagements.
+                    </p>
+
+                    <div class="hero-actions"
+                         style="justify-content:center;">
+
+                        <a href="contact.html"
+                           class="btn btn-primary">
+                            Contact Me
+                        </a>
+
+                        <a href="projects.html"
+                           class="btn btn-secondary">
+                            Explore My Projects
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-container">
+
+            <div>
+
+                <p>
+                    © <span data-current-year>2026</span>
+                    Felix Chisenga. All rights reserved.
+                </p>
+
+                <p>Professional Portfolio</p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="../index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="experience.html">Experience</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="../js/main.js"></script>
+
+</body>
+</html>
